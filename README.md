@@ -1,4 +1,4 @@
-# chaosnexus-suite/README.md
+<img src="./assets/banner.png" alt="ChaosNexus Suite Banner" />
 
 # ChaosNexus Suite
 
